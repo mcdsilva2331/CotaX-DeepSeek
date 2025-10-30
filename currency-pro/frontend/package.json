@@ -1,0 +1,12 @@
+{
+  "name": "currency-pro-frontend",
+  "version": "1.0.0",
+  "description": "Interface profissional para conversão de moedas",
+  "scripts": {
+    "start": "live-server --port=8080 --open",
+    "dev": "live-server --port=8080"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
